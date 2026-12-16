@@ -1,0 +1,4 @@
+# Keep GitHub Linguist focused on the core SQL schema & seed scripts
+# rather than the static HTML/CSS/JS interactive showcase viewer and diagram helper.
+src/** linguist-documentation
+generate_diagram.py linguist-documentation
